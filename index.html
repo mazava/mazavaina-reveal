@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mazavaina</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css">
+
+<style>
+.title-3d {
+    font-size: 4rem;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    text-shadow:
+        1px 1px 0 #ccc,
+        2px 2px 0 #bbb,
+        3px 3px 0 #aaa,
+        4px 4px 0 #999,
+        5px 5px 15px rgba(0,0,0,0.6);
+    transform: perspective(600px) rotateX(15deg);
+}
+
+.citation {
+    font-size: 3rem;
+    font-style: italic;
+    text-align: center;
+    color: white;
+}
+
+.reveal section {
+    display:flex !important;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+</style>
+</head>
+<body>
+
+<div class="reveal">
+  <div class="slides">
+
+    <section>
+      <div class="title-3d">Tongasoa eto amin'ny pejy Mazavaina</div>
+    </section>
+
+    <section>
+      <div class="citation">« Bienvenue dans ce site »</div>
+    </section>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+<script>
+Reveal.initialize({
+  hash: true,
+  controls: true,
+  progress: true,
+  transition: 'slide'
+});
+</script>
+
+</body>
+</html>

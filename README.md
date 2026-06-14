@@ -1,2 +1,1 @@
-# mazavaina-reveal
-Mazavaina techno reveal
+# Mazavaina\n\nSite Reveal.js compatible GitHub Pages.
